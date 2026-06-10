@@ -1,64 +1,86 @@
-Sistema de Supermercado - Integración Continua (CI)
+📌 Descripción
 
-Este repositorio contiene la resolución del Trabajo Práctico Integrador sobre Integración Continua (CI) utilizando Python, GitHub y GitHub Actions.
+Este repositorio contiene la resolución del Trabajo Práctico Integrador sobre Integración Continua (CI) utilizando:
 
-El proyecto es un sistema básico de procesamiento de compras de un supermercado, al cual se le ha implementado un flujo de trabajo automatizado para garantizar la calidad del código.
+🐍 Python
+🧪 Pytest
+⚙️ GitHub Actions
 
-Características del Proyecto
+El proyecto implementa un sistema básico de procesamiento de compras de supermercado con automatización de pruebas y validación continua del código.
 
-Código Fuente: Lógica de negocio para calcular totales, buscar productos más vendidos y validar datos del supermercado.
+🧪 Pruebas Unitarias
 
-Pruebas Unitarias: Implementadas con pytest para validar automáticamente el correcto funcionamiento de las funciones principales.
+Se implementaron pruebas automáticas con pytest para validar:
 
-Integración Continua (CI): Pipeline configurado con GitHub Actions que se ejecuta automáticamente en cada Pull Request.
+✅ Cálculos de importes
+✅ Procesamiento de sucursales
+✅ Productos más vendidos
+✅ Manejo de datos inválidos
 
-Protección de Ramas: La rama main está protegida. Solo se aceptan cambios mediante Pull Requests que hayan pasado exitosamente todos los tests automatizados.
+⚙️ Integración Continua (CI)
 
-Requisitos Previos
+[!IMPORTANT]
+El proyecto utiliza GitHub Actions para ejecutar automáticamente la suite de tests en cada Pull Request.
 
-Para ejecutar este proyecto localmente, necesitas tener instalado:
+🔒 Protección de Rama
 
+[!WARNING]
+La rama main está protegida.
+
+✔ Solo se aceptan cambios mediante Pull Requests
+✔ Todos los tests deben pasar correctamente antes del merge
+
+📋 Requisitos Previos
+
+Antes de ejecutar el proyecto, necesitás tener instalado:
+```bash
 Python 3.8 o superior
+pip
+```
+📥 Instalación
+1️⃣ Clonar el repositorio
+```bash
+git clone https://github.com/TU_USUARIO/TP1_Supermercado_tesst.git
+```
 
-pip (gestor de paquetes de Python)
+2️⃣ Entrar al proyecto
 
-Instalación
+```bash
+cd TP1_Supermercado_tesst
+```
 
-Clona este repositorio en tu máquina local:
-
-git clone [https://github.com/TU_USUARIO/TU_REPOSITORIO.git](https://github.com/TU_USUARIO/TU_REPOSITORIO.git)
-
-
-Navega al directorio del proyecto:
-
-cd TU_REPOSITORIO
-
-
-Instala las dependencias necesarias leyendo el archivo de requerimientos:
-
+3️⃣ Instalar dependencias
+```bash
 pip install -r requirements.txt
-
-
-Ejecución de las Pruebas (Tests)
-
-Para correr las pruebas unitarias localmente y verificar que todo el sistema funciona correctamente, ejecuta el siguiente comando en la raíz del proyecto:
-
+```
+🧪 Ejecución de Tests
+Ejecutar todos los tests
+```bash
 pytest
+```
+🔄 Flujo de Trabajo (Workflow)
+
+El proyecto sigue un flujo basado en Pull Requests.
 
 
-Si deseas ver un reporte más detallado de los tests, puedes ejecutar:
-
-pytest -v
+<img width="903" height="154" alt="image" src="https://github.com/user-attachments/assets/6bd8d89e-ac0c-46e2-abb4-41a1fc13242f" />
 
 
-Flujo de Trabajo (Workflow)
+📂 Estructura del Proyecto
 
-Este repositorio utiliza un flujo de trabajo basado en Pull Requests:
 
-No se permiten commits directos a la rama main.
+```bash
+📦 proyecto
+ ┣ 📜 comprasWA.py
+ ┣ 📜 test_comprasWA.py
+ ┣ 📜 Compras.csv
+ ┣ 📜 requirements.txt
+ ┗ 📜 README.md
+```
 
-Toda nueva característica o corrección debe realizarse en una rama secundaria (feature-branch).
+✅ Tecnologías Utilizadas
+Python
+Pandas
+Pytest
+GitHub Actions
 
-Al abrir un Pull Request hacia main, GitHub Actions ejecutará automáticamente la suite de tests.
-
-El "Merge" solo se habilitará si todos los tests pasan con éxito.
