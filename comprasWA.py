@@ -1,5 +1,6 @@
 import pandas as pd
 
+falla sarasa
 
 def cargar_datos(ruta_archivo):
     return pd.read_csv(ruta_archivo)
@@ -22,6 +23,7 @@ def procesar_producto(df, i, producto):
 
     return i, cantidad_total, importe_total
 
+error 
 
 def procesar_sucursal(df, i):
     sucursal = df['PRSUC'][i]
@@ -100,3 +102,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+holamundo
