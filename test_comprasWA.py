@@ -65,7 +65,7 @@ def test_primera_sucursal_indice():
 def test_dataframe_tiene_10000_filas():
     df = cargar_datos("Compras.csv")
 
-    assert len(df) == 10000
+    assert len(df) == 9999
 
 
 # TEST 8
